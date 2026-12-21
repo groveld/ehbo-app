@@ -15,7 +15,7 @@
     "@ehbo/shared": "*",
     "@fastify/cookie": "^11.1.5",
     "@fastify/static": "^10.1.12",
-    "fastify": "^5.12.8",
+    "fastify": "^5.12.9",
     "pmtiles": "^4.5.0"
   }
 }
